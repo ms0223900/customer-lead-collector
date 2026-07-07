@@ -147,6 +147,8 @@ CREATE POLICY "Allow anon select copy" ON public.landing_page_copy FOR SELECT US
 
 若你已完成基礎實作練習，或想直接挑戰 **Sprint 3 以後的進階功能**，可從分支 **`course/student-advanced-features`** 開始。此分支已實作 Sprint 1、Sprint 2 的基礎功能：
 
+> **與 `main` 的差異**：`main` 分支為講師自行開發、維護用，可能包含尚未對齊課程進度的實驗性變更，**不建議學員用於練習**。學員請以 `course/student-advanced-features`（或課程指定的其他 `course/*` 分支）為起點。
+
 | Sprint | 內容 | 對應 US |
 | ------ | ---- | ------- |
 | **Sprint 1** | 課程銷售頁、等候名單表單 | US-01、US-03、US-04 |
