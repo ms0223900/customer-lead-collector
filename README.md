@@ -142,3 +142,20 @@ CREATE POLICY "Allow anon select copy" ON public.landing_page_copy FOR SELECT US
 1. 詳閱 `[docs/spec.md](docs/spec.md)` 了解產品功能要求、驗收邊界與欄位定義。
 2. 詳閱 `[docs/mvp-concepts.md](docs/mvp-concepts.md)` 理解本系統的課程定位。
 3. 依序執行 User Stories (US-01 至 US-N) 來逐步實現功能、提交 commit，並在每階段使用對應的 AI 開發模式及驗收 Skills。
+
+### 進階功能起點分支
+
+若你已完成基礎實作練習，或想直接挑戰 **Sprint 3 以後的進階功能**，可從分支 **`course/student-advanced-features`** 開始。此分支已實作 Sprint 1、Sprint 2 的基礎功能：
+
+| Sprint | 內容 | 對應 US |
+| ------ | ---- | ------- |
+| **Sprint 1** | 課程銷售頁、等候名單表單 | US-01、US-03、US-04 |
+| **Sprint 2** | 名單寫入資料庫、後台名單列表 | US-05、US-07 |
+
+```bash
+git fetch origin
+git checkout course/student-advanced-features
+npm install
+```
+
+接著請依 [`docs/user-stories/`](docs/user-stories/) 從 **Sprint 3**（事件追蹤、Dashboard）起繼續實作。
